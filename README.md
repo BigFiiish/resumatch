@@ -17,6 +17,8 @@ Paste a resume and a job description, and ResuMatch returns:
 
 Works **fully offline by default**: no API key, no accounts, no data leaves your machine.
 
+![ResuMatch screenshot](docs/screenshot.png)
+
 ## How it works
 
 ```
