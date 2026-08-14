@@ -17,6 +17,8 @@ Paste a resume and a job description, and ResuMatch returns:
 
 Works **fully offline by default**: no API key, no accounts, no data leaves your machine.
 
+**Live:** [resumatch-livid.vercel.app](https://resumatch-livid.vercel.app)
+
 ![ResuMatch screenshot](docs/screenshot.png)
 
 ## How it works
@@ -87,6 +89,15 @@ Covers skill extraction (including word-boundary edge cases), score direction an
 | Backend  | Python 3.11+, FastAPI, Pydantic v2, httpx                     |
 | AI       | OpenAI-compatible chat completions, deterministic fallback    |
 | CI       | GitHub Actions — pytest + frontend type-check and build       |
+| Hosting  | Vercel — Vite static UI + FastAPI `/api` on one domain        |
+
+## Deploy
+
+Production is at [resumatch-livid.vercel.app](https://resumatch-livid.vercel.app). The Vite app and FastAPI analyzer share that URL (`POST /api/analyze`). Demo mode needs no API key; set `OPENAI_API_KEY` on the Vercel project for LLM-written advice.
+
+```bash
+npx vercel --prod
+```
 
 ## License
 
